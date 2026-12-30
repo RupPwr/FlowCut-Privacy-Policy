@@ -2,52 +2,57 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FlowCut — Privacy Policy</title>
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    padding: 16px 15px 40px;
-    background: #0D0F14;
-    color: #B4BDCB;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-size: 13.5px;
-    line-height: 1.58;
-    word-wrap: break-word;
-  }
-  h1 { color: #F3F6FA; font-size: 21px; margin: 4px 0 10px; line-height: 1.28; }
-  h2 { color: #F3F6FA; font-size: 16.5px; margin: 22px 0 8px; padding-top: 4px; border-bottom: 1px solid #222735; padding-bottom: 4px; }
-  h3 { color: #E2E8F2; font-size: 14.5px; margin: 16px 0 6px; }
-  h4 { color: #D2DAE6; font-size: 13.5px; margin: 12px 0 4px; }
-  p { margin: 8px 0; }
-  ul, ol { margin: 6px 0 10px; padding-left: 20px; }
-  li { margin: 4px 0; }
-  strong { color: #EAF0F7; }
-  em { color: #CBD3E1; }
-  code { background: #1A1F2B; color: #90C2FF; padding: 1px 5px; border-radius: 4px; font-family: ui-monospace, monospace; font-size: 12px; }
-  a { color: #5CA4FF; text-decoration: none; }
-  hr { border: none; border-top: 1px solid #242936; margin: 18px 0; }
-  .table-wrap { overflow-x: auto; margin: 10px 0 14px; border: 1px solid #242936; border-radius: 8px; background: #141720; }
-  table { border-collapse: collapse; width: 100%; font-size: 12.2px; }
-  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #242936; vertical-align: top; }
-  th { color: #F3F6FA; background: #1A1E29; font-weight: 600; }
-  tr:last-child td { border-bottom: none; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlowCut Open Source Licenses</title>
 </head>
-<body>
+<body style="margin:0;background:#fff">
+<style> to the closing </div> of .fc-policy into HTML view -->
+<style> to the closing </div> of .fc-policy into HTML view -->
+<style>
+.fc-policy{color-scheme:light;--bg:#fff;--fg:#121212;--muted:#121212;--line:#d4d4d4;--soft:#fff;--accent:#121212;
+  background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:32px 20px 48px;overflow-wrap:break-word}
+.fc-policy *{box-sizing:border-box}
+.fc-policy .wrap{max-width:760px;margin:0 auto}
+.fc-policy h1,.fc-policy h2,.fc-policy h3{color:var(--fg);line-height:1.25;font-family:inherit}
+.fc-policy h1{font-size:2rem;margin:0 0 6px}
+.fc-policy h2{font-size:1.35rem;margin:44px 0 12px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:12px}
+.fc-policy h3{font-size:1.05rem;margin:24px 0 8px}
+.fc-policy p{margin:0 0 14px}
+.fc-policy ul{margin:0 0 14px;padding-left:22px}
+.fc-policy li{margin-bottom:6px}
+.fc-policy a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.fc-policy a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fc-policy code{font:0.86em ui-monospace,Consolas,monospace;background:var(--soft);padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+.fc-policy .date{color:var(--muted);margin-bottom:20px}
+.fc-policy .cut{height:4px;margin:0 0 24px;background:linear-gradient(90deg,var(--accent) 0 38%,transparent 38% 39.5%,var(--accent) 39.5% 71%,transparent 71% 72.5%,var(--line) 72.5%)}
+.fc-policy nav{background:var(--soft);border-radius:8px;padding:16px 20px;margin:28px 0 0}
+.fc-policy nav ol{margin:0;padding-left:22px;columns:2 260px}
+.fc-policy table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:.93rem}
+.fc-policy th,.fc-policy td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid var(--line)}
+.fc-policy thead th{background:var(--soft)}
+.fc-policy .note{border-left:4px solid var(--accent);padding-left:14px}
+.fc-policy footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);text-align:center}
+@media (max-width:560px){
+  .fc-policy thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .fc-policy table,.fc-policy tbody,.fc-policy tr,.fc-policy th,.fc-policy td{display:block;width:100%}
+  .fc-policy tr{border:1px solid var(--line);border-radius:6px;margin-bottom:10px;padding:6px 0}
+  .fc-policy th,.fc-policy td{border:0;padding:3px 12px}
+}
+.fc-policy table{font-size:.85rem}
+@media (max-width:560px){.fc-policy td[data-label]::before{content:attr(data-label) ": ";font-weight:700}}
+.fc-policy pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.78rem;line-height:1.5;border:1px solid var(--line);border-radius:6px;padding:12px}
+.fc-policy pre code{font-size:inherit;padding:0;background:none}
+.fc-policy hr{border:0;margin:0}
+</style>
+<div class="fc-policy">
+<div class="wrap">
 <h1>FlowCut — Privacy Policy</h1>
-<p><strong>Effective Date:</strong> December 30, 2026</p>
-<p><strong>Last Updated:</strong> December 30, 2026</p>
-<p><strong>Application:</strong> FlowCut (<code>com.flowcut.app</code>)</p>
-<p><strong>Developer:</strong> FlowCut Team</p>
-<p><strong>Support &amp; Privacy Contact:</strong> <code>support.ruplebs@gmail.com</code></p>
-<p><strong>Hosted URL:</strong> https://ruppwr.github.io/FlowCut-Privacy-Policy/</p>
+<p><strong>Effective Date:</strong> December 30, 2026<br><strong>Last Updated:</strong> December 30, 2026<br><strong>Application:</strong> FlowCut (<code>com.flowcut.app</code>)<br><strong>Developer:</strong> FlowCut Team<br><strong>Support &amp; Privacy Contact:</strong> <a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a><br><strong>Hosted URL:</strong> <a href="https://ruppwr.github.io/FlowCut-Privacy-Policy/">https://ruppwr.github.io/FlowCut-Privacy-Policy/</a></p>
 <hr>
 <p><strong>FlowCut</strong> (&quot;FlowCut&quot;, &quot;the App&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is an <strong>offline-first</strong> Android video, photo, and audio editing application provided by <strong>FlowCut Team</strong>. We respect and are committed to protecting your personal privacy. <strong>Please pay special attention to the bolded terms in this Privacy Policy, as they describe important details about your rights, device permissions, on-device processing, limited network transmissions, and local data controls.</strong></p>
 <p>Before downloading, installing, using, or continuing to use FlowCut, please read and understand this Privacy Policy carefully.</p>
-<p><strong>Important Notice for Minors &amp; Guardians:</strong> This Privacy Policy sets out our practices regarding children and minors in <strong>Section 11 (Children Under 13 and Minors)</strong>. If you are the parent or legal guardian of a minor, please review Section 11 carefully and decide whether to permit use of the App. Please guide minors to protect their personal information and not submit personal details (such as an email address inside Feedback) without your consent. If you are a minor, please read this Privacy Policy with your parent or legal guardian and obtain their consent before using the App or submitting any information.</p>
+<p><strong>Important Notice for Minors &amp; Guardians:</strong> This Privacy Policy sets out our practices regarding children and minors in <strong>Section 10 (Children Under 13 and Minors)</strong>. If you are the parent or legal guardian of a minor, please review Section 10 carefully and decide whether to permit use of the App. Please guide minors to protect their personal information and not submit personal details (such as an email address inside Feedback) without your consent. If you are a minor, please read this Privacy Policy with your parent or legal guardian and obtain their consent before using the App or submitting any information.</p>
 <hr>
 <h3>Table of Contents</h3>
 <ol>
@@ -64,82 +69,97 @@
 <li>Children Under 13 and Minors</li>
 <li>Contact Us</li>
 <li>Changes to This Privacy Policy</li>
-<hr>
-<h2>1. Overview &amp; Privacy-First Design</h2>
 </ol>
+<hr>
+<h2 id="1-overview--privacy-first-design">1. Overview &amp; Privacy-First Design</h2>
 <ul>
 <li><strong>Local, On-Device Editing:</strong> All core video, photo, audio, voiceover, overlay, Picture-in-Picture (PIP), text, caption, sticker, mosaic, filter, effect, transition, stabilization, noise reduction, beat detection, reverse video, Auto Cutout (subject segmentation), preview rendering, and MP4 export processing happens <strong>locally on your device</strong>.</li>
 <li><strong>No User Accounts &amp; No Media Uploads:</strong> FlowCut does <strong>not</strong> require account registration or sign-in, and <strong>never</strong> uploads your videos, photos, audio files, voiceovers, subtitles, custom fonts, cutout masks, or editing drafts to FlowCut servers.</li>
 <li><strong>No Advertising SDKs &amp; No Sale of Data:</strong> FlowCut does <strong>not</strong> integrate advertising networks (such as AdMob, AppLovin, Unity Ads, Vungle, InMobi, or Pangle), does <strong>not</strong> display personalized ads, and does <strong>not</strong> sell, rent, or trade your personal information.</li>
-<li><strong>Only Two Limited Network Uses:</strong> FlowCut uses network access <strong>strictly</strong> for:</li>
-</ul>
-<ol>
-<li><strong>Voluntary In-App Feedback Delivery</strong> when you choose to submit feedback in <strong>Settings → Feedback</strong> (see <strong>Section 4</strong>); and</li>
+<li><strong>Only Limited Network Uses:</strong> FlowCut uses network access <strong>strictly</strong> for:<ol>
+<li><strong>Voluntary In-App Feedback Delivery</strong> when you choose to submit feedback in <strong>Settings → Feedback</strong> (see <strong>Section 4</strong>);</li>
+<li><strong>Viewing Hosted Legal Documents</strong> when you open <strong>Settings → Legal</strong> (static HTML pages fetched over HTTPS from GitHub Pages inside a locked-down in-app WebView with JavaScript, cookies, and DOM storage disabled — see <strong>Section 2C</strong> and <strong>Section 5</strong>); and</li>
 <li><strong>Google ML Kit Routine Diagnostic Telemetry</strong> emitted automatically by the bundled Google ML Kit Selfie Segmentation SDK for API reliability and performance (see <strong>Section 3</strong>).</li>
+</ol>
+</li>
+</ul>
 <hr>
-<h2>2. How We Collect and Use Your Personal Information &amp; Device Permissions</h2>
+<h2 id="2-how-we-collect-and-use-your-personal-information--device-permissions">2. How We Collect and Use Your Personal Information &amp; Device Permissions</h2>
 <p>To provide video editing, audio recording, and file import/export features, FlowCut requests <strong>only</strong> the device permissions strictly needed for the features you use:</p>
 <h3>A. Device Permissions</h3>
-<li><strong>Photos &amp; Videos / Storage Permissions (Required for editing &amp; importing media):</strong></li>
-</ol>
+<ol>
+<li><p><strong>Photos &amp; Videos / Storage Permissions (Required for editing &amp; importing media):</strong></p>
 <ul>
-<li><strong>Android 13+ (API 33+):</strong> <code>READ_MEDIA_VIDEO</code> and <code>READ_MEDIA_IMAGES</code> — used strictly to display and let you select videos and images from your device inside FlowCut's in-app gallery.</li>
+<li><strong>Android 13+ (API 33+):</strong> <code>READ_MEDIA_VIDEO</code> and <code>READ_MEDIA_IMAGES</code> — used strictly to display and let you select videos and images from your device inside FlowCut&#39;s in-app gallery.</li>
 <li><strong>Android 14+ (API 34+):</strong> <code>READ_MEDIA_VISUAL_USER_SELECTED</code> — supports partial (&quot;Select photos and videos&quot;) access if you prefer to grant FlowCut access only to specific media files.</li>
 <li><strong>Android 11–12 (API 30–32):</strong> <code>READ_EXTERNAL_STORAGE</code> (<code>maxSdkVersion=&quot;32&quot;</code>) — legacy read access solely for selecting local videos and photos on older Android versions.</li>
-<li><strong>What we do NOT do:</strong> We do <strong>not</strong> upload, copy to external servers, secretly scan, modify, or delete your original gallery files. Exporting writes a new MP4 file to <strong><code>Movies/FlowCut</code></strong> using Android's Scoped Storage (<code>MediaStore</code>).</li>
+<li><strong>What we do NOT do:</strong> We do <strong>not</strong> upload, copy to external servers, secretly scan, modify, or delete your original gallery files. Exporting writes a new MP4 file to <strong><code>Movies/FlowCut</code></strong> using Android&#39;s Scoped Storage (<code>MediaStore</code>).</li>
 </ul>
-<ol>
-<li><strong>Microphone Permission (Optional — <code>RECORD_AUDIO</code>):</strong></li>
-</ol>
+</li>
+<li><p><strong>Microphone Permission (Optional — <code>RECORD_AUDIO</code>):</strong></p>
 <ul>
 <li>Requested <strong>only on demand</strong> when you tap <strong>Record</strong> inside the Audio tool to capture a voiceover.</li>
-<li>This permission is used <strong>exclusively</strong> for recording voiceovers inside your project. Recorded audio is saved strictly inside FlowCut's private local storage / draft data on your device and is <strong>never</strong> uploaded to FlowCut or third-party servers. If you delete the recording from your project/draft or clear app data, FlowCut deletes its stored copy.</li>
+<li>This permission is used <strong>exclusively</strong> for recording voiceovers inside your project. Recorded audio is saved strictly inside FlowCut&#39;s private local storage / draft data on your device and is <strong>never</strong> uploaded to FlowCut or third-party servers. If you delete the recording from your project/draft or clear app data, FlowCut deletes its stored copy.</li>
 </ul>
-<ol>
-<li><strong>Network &amp; Boot-Completion Permissions (Declared for Feedback Queue &amp; SDK Diagnostics):</strong></li>
-</ol>
+</li>
+<li><p><strong>Network &amp; Boot-Completion Permissions (Declared for Feedback Queue &amp; SDK Diagnostics):</strong></p>
 <ul>
 <li><code>INTERNET</code> — used <strong>only</strong> to transmit Feedback you voluntarily submit via HTTPS (see <strong>Section 4</strong>) and by Google ML Kit Selfie Segmentation / Google DataTransport for routine SDK technical diagnostics (see <strong>Section 3</strong>).</li>
 <li><code>ACCESS_NETWORK_STATE</code> — used to check whether your device has internet connectivity so that Feedback submitted while offline stays safely queued and sends automatically once connectivity is restored (and used by ML Kit DataTransport).</li>
-<li><code>RECEIVE_BOOT_COMPLETED</code> — used <strong>solely</strong> so Android's system <code>JobScheduler</code> (<code>FeedbackSyncJobService</code>, non-exported) can resume delivering any unsent Feedback items that were queued before your device restarted. It does <strong>not</strong> run media tasks or track your device in the background.</li>
-<li><strong>Android 13+ (API 33+):</strong> <code>READ_MEDIA_AUDIO</code> — requested on demand when opening Audio Studio's local audio library tab so you can select audio tracks inside FlowCut. Video Editor and My Exports use Android's system picker / Scoped Storage without requiring broad audio scans.</li><li><strong>Background Processing &amp; Notifications (Video &amp; Audio Studio Exports):</strong> <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PROCESSING</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code> (API 30–34 / fallback), and <code>POST_NOTIFICATIONS</code> (API 33+, optional) — used solely to keep long-running Video Editor and Audio Studio exports active with a progress notification and Cancel action. Exports still complete even if notifications are denied.</li><h3>B. Permissions FlowCut Does NOT Request</h3>
+<li><code>RECEIVE_BOOT_COMPLETED</code> — used <strong>solely</strong> so Android&#39;s system <code>JobScheduler</code> (<code>FeedbackSyncJobService</code>, non-exported) can resume delivering any unsent Feedback items that were queued before your device restarted. It does <strong>not</strong> run media tasks or track your device in the background.</li>
+</ul>
+</li>
+<li><p><strong>Audio Library &amp; Foreground Export Permissions:</strong></p>
+<ul>
+<li><strong>Android 13+ (API 33+):</strong> <code>READ_MEDIA_AUDIO</code> — requested on demand when opening Audio Studio&#39;s local audio library tab so you can pick audio tracks inside FlowCut. Video Editor and My Exports avoid broad audio scans by using Android&#39;s system picker / Scoped Storage.</li>
+<li><strong>Background Processing &amp; Notifications (Video &amp; Audio Studio Exports):</strong> <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PROCESSING</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code> (API 30–34 / fallback), and <code>POST_NOTIFICATIONS</code> (API 33+, optional) — used solely to keep long-running Video Editor and Audio Studio exports active with a progress notification and Cancel action. Exports still complete if notifications are denied.</li>
+</ul>
+</li>
+</ol>
+<h3>B. Permissions FlowCut Does NOT Request</h3>
 <p>FlowCut does <strong>not</strong> declare or request:</p>
+<ul>
 <li><strong>Camera</strong> (<code>CAMERA</code>)</li>
-<!-- READ_MEDIA_AUDIO declared on demand for Audio Studio -->
 <li><strong>Display Over Other Apps / Floating Window</strong> (<code>SYSTEM_ALERT_WINDOW</code>)</li>
-<!-- POST_NOTIFICATIONS declared optionally for Audio Studio export -->
 <li><strong>Location</strong> (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>)</li>
 <li><strong>Contacts, Call Logs, SMS, Phone State, or Bluetooth</strong></li>
 <li><strong>Advertising ID</strong> (<code>AD_ID</code>)</li>
+</ul>
 <h3>C. System File Picker, Sharing, Clipboard &amp; External Links</h3>
-<li><strong>System File Picker:</strong> Video Editor audio imports (<code>GetContent</code>), custom <code>.ttf</code>/<code>.otf</code> fonts (<code>OpenDocument</code>), <code>.srt</code> subtitle files (<code>OpenDocument</code>), and missing-media relinks for drafts (<code>OpenDocument</code>) are selected directly through Android's built-in system picker, giving FlowCut access <strong>only</strong> to the specific files you choose.</li>
+<ul>
+<li><strong>System File Picker:</strong> Video Editor audio imports (<code>GetContent</code>), custom <code>.ttf</code>/<code>.otf</code> fonts (<code>OpenDocument</code>), <code>.srt</code> subtitle files (<code>OpenDocument</code>), and missing-media relinks for drafts (<code>OpenDocument</code>) are selected directly through Android&#39;s built-in system picker, giving FlowCut access <strong>only</strong> to the specific files you choose.</li>
 <li><strong>Incoming Share Intents (<code>ACTION_SEND</code> / <code>ACTION_SEND_MULTIPLE</code>):</strong> When you share a video, image, or audio file into FlowCut from another app, FlowCut imports it locally using the temporary URI read permission granted by Android.</li>
-<li><strong>Outgoing Share Sheet:</strong> When you share an exported video or tap <strong>Invite Friends</strong>, FlowCut opens Android's standard Share Sheet (<code>ACTION_SEND</code>). <strong>Nothing leaves your device until you actively choose a destination app and confirm sharing.</strong></li>
+<li><strong>Outgoing Share Sheet:</strong> When you share an exported video or tap <strong>Invite Friends</strong>, FlowCut opens Android&#39;s standard Share Sheet (<code>ACTION_SEND</code>). <strong>Nothing leaves your device until you actively choose a destination app and confirm sharing.</strong></li>
 <li><strong>Clipboard Access:</strong> FlowCut reads the system clipboard <strong>only</strong> when you tap <strong>Paste</strong> inside the Captions/Text tool. FlowCut writes to the clipboard <strong>only</strong> when you choose to copy feedback/app info, or as a fallback if no compatible app is installed to open an external link.</li>
-<li><strong>In-App Legal Viewer &amp; External Links:</strong> Selecting <strong>Privacy Policy</strong>, <strong>Terms &amp; Conditions</strong>, or <strong>Acknowledgements</strong> inside <strong>Settings → Legal</strong> displays our static legal pages inside a restricted in-app <code>WebView</code> (with JavaScript, cookies/DOM storage, and file/content access disabled) with automatic fallback to bundled offline copies. Tapping third-party links inside those pages opens your device's installed web browser (<code>ACTION_VIEW</code>). <strong>Open Source Licenses</strong> renders bundled offline license texts directly from app assets with zero network requirement.</li>
+<li><strong>In-App Legal Viewer &amp; External Links:</strong> Tapping <strong>Settings → Legal</strong> opens a bottom sheet with four documents (<strong>Privacy Policy</strong>, <strong>Terms &amp; Conditions</strong>, <strong>Acknowledgements</strong>, and <strong>Open Source Licenses</strong>). All four load online over HTTPS from static GitHub Pages (<code>ruppwr.github.io</code>) inside a locked-down in-app WebView (JavaScript, cookies, DOM storage, and file/content access disabled) and require an active internet connection. Tapping any external link inside those documents launches your device&#39;s installed web browser (<code>ACTION_VIEW</code>).</li>
+</ul>
 <h3>D. Internal AndroidX Declarations</h3>
+<ul>
 <li><code>com.flowcut.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> is an automatic signature-level internal permission merged by AndroidX Core to protect dynamic broadcast receivers within the App. It cannot access user data or the network.</li>
 <li><code>android.permission.DUMP</code> protects AndroidX <code>ProfileInstallReceiver</code> (used by Android for local baseline profile installation) and is restricted to system processes.</li>
+</ul>
 <hr>
-<h2>3. On-Device Processing, Google ML Kit &amp; Diagnostic Telemetry</h2>
+<h2 id="3-on-device-processing-google-ml-kit--diagnostic-telemetry">3. On-Device Processing, Google ML Kit &amp; Diagnostic Telemetry</h2>
 <p>FlowCut does <strong>not</strong> use cloud AI servers (no remote video/image/audio upload to ElevenLabs, Google Cloud Speech/TTS, Microsoft Azure, or FlowCut servers). All intelligent features — including <strong>Auto Cutout (subject segmentation)</strong>, <strong>video stabilization</strong>, <strong>noise reduction</strong>, <strong>beat detection</strong>, <strong>audio waveform extraction</strong>, <strong>reverse video</strong>, and <strong>local caption splitting / <code>.srt</code> parsing</strong> — run <strong>on your device</strong>.</p>
 <p>For <strong>Auto Cutout</strong>, FlowCut bundles <strong>Google ML Kit Selfie Segmentation</strong> (<code>com.google.mlkit:segmentation-selfie:16.0.0-beta6</code>, bundled offline on-device model):</p>
+<ul>
 <li><strong>Your media stays strictly on device:</strong> Input images, video frames, and generated cutout masks are processed locally inside your device memory and are <strong>never</strong> transmitted to Google or FlowCut servers.</li>
-<li><strong>Routine SDK diagnostic &amp; usage telemetry:</strong> As documented by Google for ML Kit Android SDKs, ML Kit automatically transmits limited technical diagnostic metrics over HTTPS to Google via <strong>Google DataTransport</strong> (<code>com.google.android.datatransport</code>) strictly to maintain API reliability, security, and performance. This data may include:</li>
+<li><strong>Routine SDK diagnostic &amp; usage telemetry:</strong> As documented by Google for ML Kit Android SDKs, ML Kit automatically transmits limited technical diagnostic metrics over HTTPS to Google via <strong>Google DataTransport</strong> (<code>com.google.android.datatransport</code>) strictly to maintain API reliability, security, and performance. This data may include:<ul>
 <li>Device manufacturer, model, OS version/build, and available ML hardware accelerators</li>
 <li>App package name (<code>com.flowcut.app</code>) and app version</li>
 <li>Non-permanent, per-installation identifiers (not used to track you across unrelated apps)</li>
 <li>API latency, configuration (image format/resolution), input/output sizes, feature version, event types, and error codes</li>
-<li><strong>More Information:</strong> Review Google's <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms of Service</a>, <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android Data Disclosure</a>, and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ul>
+</li>
+<li><strong>More Information:</strong> Review Google&#39;s <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms of Service</a>, <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android Data Disclosure</a>, and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ul>
 <h3>Local Performance Monitoring (<code>AndroidX JankStats</code>)</h3>
 <p>FlowCut uses <strong>AndroidX <code>JankStats</code></strong> (<code>androidx.metrics:metrics-performance</code>) <strong>strictly in memory on your device</strong> to monitor preview frame timing and adapt rendering smoothness. Release builds compile with <code>PERF_TELEMETRY = false</code>. <strong>No <code>JankStats</code> logs or profiling metrics are ever sent off your device.</strong></p>
 <hr>
-<h2>4. In-App Feedback, Automatic Email Delivery &amp; Offline Queue</h2>
+<h2 id="4-in-app-feedback-automatic-email-delivery--offline-queue">4. In-App Feedback, Automatic Email Delivery &amp; Offline Queue</h2>
 <p>When you voluntarily submit feedback through <strong>Settings → Feedback</strong>:</p>
-</ul>
 <ol>
-<li><strong>Information Collected in Feedback:</strong></li>
-</ol>
+<li><p><strong>Information Collected in Feedback:</strong></p>
 <ul>
 <li>Feedback topic/category (<code>Bug Report</code>, <code>Feature Request</code>, <code>Export Issue</code>, or <code>General</code>)</li>
 <li>Star rating (<code>1–5</code>)</li>
@@ -149,56 +169,64 @@
 <li>FlowCut app version string (<code>appVersion</code>)</li>
 <li><strong>Optional Device Diagnostics</strong> (device manufacturer, model, Android OS version, and API level) — <strong>included ONLY when the &quot;Include Device &amp; App Info&quot; toggle is turned ON</strong></li>
 </ul>
-<ol>
-<li><strong>How Feedback Is Delivered (No Paid APIs, No Hardcoded Credentials):</strong></li>
-</ol>
+</li>
+<li><p><strong>How Feedback Is Delivered (No Paid APIs, No Hardcoded Credentials):</strong></p>
 <ul>
 <li>Your submission is sent over <strong>HTTPS (TLS encrypted in transit)</strong> directly from the App to a dedicated <strong>Google Apps Script Web App</strong> relay endpoint managed by FlowCut Team (with zero SMTP passwords or API keys embedded in the APK).</li>
 <li>Strict security checks apply: HTTPS-only, no cleartext fallback, capped redirect hops (maximum 3) restricted to Google Apps Script domains (<code>script.google.com</code> / <code>script.googleusercontent.com</code>), and plain-text email formatting with header-injection sanitization.</li>
-<li>The relay forwards your submission as a plain-text email via Google <code>MailApp</code> to our support inbox (<strong><code>support.ruplebs@gmail.com</code></strong>).</li>
+<li>The relay forwards your submission as a plain-text email via Google <code>MailApp</code> to our support inbox (<strong><a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a></strong>).</li>
 <li>To prevent data loss if daily email quotas are temporarily reached or sending errors occur, the relay may optionally log feedback metadata (timestamp, Feedback ID, category, rating, message, optional reply-to email, app version, optional device info, and delivery status) to a <strong>private Google Sheet</strong> owned by FlowCut Team.</li>
 <li>Rate limiting (20 requests/minute) and server-side idempotency checks (caching up to 150 recent Feedback IDs and a 6-hour temporary cache) prevent duplicate emails and abuse.</li>
 </ul>
-<ol>
-<li><strong>Offline Queue &amp; Automatic Retry:</strong></li>
-</ol>
+</li>
+<li><p><strong>Offline Queue &amp; Automatic Retry:</strong></p>
 <ul>
-<li>If you have no internet connection or delivery temporarily fails, your feedback is stored safely in <strong>FlowCut's private local app storage</strong> (up to <strong>200 queued items</strong> and <strong>50 recent duplicate-prevention fingerprints</strong>).</li>
-<li>Android's <code>JobScheduler</code> (<strong><code>FeedbackSyncJobService</code></strong>, non-exported) automatically retries queued items once internet connectivity returns — including after the App is closed or your device restarts (with exponential backoff up to <strong>8 retry attempts</strong>).</li>
+<li>If you have no internet connection or delivery temporarily fails, your feedback is stored safely in <strong>FlowCut&#39;s private local app storage</strong> (up to <strong>200 queued items</strong> and <strong>50 recent duplicate-prevention fingerprints</strong>).</li>
+<li>Android&#39;s <code>JobScheduler</code> (<strong><code>FeedbackSyncJobService</code></strong>, non-exported) automatically retries queued items once internet connectivity returns — including after the App is closed or your device restarts (with exponential backoff up to <strong>8 retry attempts</strong>).</li>
 <li>FlowCut displays your delivery status and keeps up to <strong>20 recent entries</strong> in your local <strong>Feedback History</strong>.</li>
 <li><strong>What Feedback NEVER includes:</strong> FlowCut <strong>never</strong> attaches or uploads videos, photos, audio recordings, project drafts, contacts, or media file paths with Feedback.</li>
-<hr>
-<h2>5. Cookies, Local Storage &amp; Tracking Technologies</h2>
-<li><strong>No Browser Cookies or Tracking Pixels:</strong> FlowCut does <strong>not</strong> set, read, or use HTTP cookies, web beacons, or cross-app advertising trackers. Its in-app legal viewer only displays FlowCut's own static legal pages (<code>ruppwr.github.io</code>) or offline bundled licenses with JavaScript and DOM storage disabled.</li>
-<li><strong>Local App Storage (Functional Only):</strong> FlowCut uses Android's private app storage (<code>SharedPreferences</code>, local JSON files, SQLite draft index, and app cache directories) <strong>solely</strong> to remember your preferences (language, default export resolution, frame rate, quality preset, aspect ratio, auto-save and keep-screen-on toggles), project drafts, gallery permission prompt state, thumbnail/waveform caches, feedback history, and the offline feedback queue.</li>
-<li><strong>External Websites:</strong> If you choose to tap an external link inside a legal page (such as third-party license or Google policy links), those websites open in your device's browser and are governed by their own cookie and privacy policies.</li>
-<hr>
-<h2>6. Why We Collect Your Information</h2>
-<p>We process the strictly limited information described in this Privacy Policy only for the following legitimate purposes:</p>
 </ul>
+</li>
+</ol>
+<hr>
+<h2 id="5-cookies-local-storage--tracking-technologies">5. Cookies, Local Storage &amp; Tracking Technologies</h2>
+<ul>
+<li><strong>No Tracking Cookies or Pixels:</strong> FlowCut does <strong>not</strong> set, read, or use advertising cookies, web beacons, or cross-app trackers. Its locked-down Legal WebView loads only FlowCut&#39;s static GitHub Pages documents with JavaScript, cookies, and DOM storage disabled.</li>
+<li><strong>Local App Storage (Functional Only):</strong> FlowCut uses Android&#39;s private app storage (<code>SharedPreferences</code>, local JSON files, SQLite draft index, and app cache directories) <strong>solely</strong> to remember your preferences (language, default export resolution, frame rate, quality preset, aspect ratio, auto-save and keep-screen-on toggles), project drafts, gallery permission prompt state, thumbnail/waveform caches, feedback history, and the offline feedback queue.</li>
+<li><strong>External Websites:</strong> If you choose to tap an external link inside a legal document (such as third-party privacy policies or license references), those websites open in your device&#39;s browser and are governed by their own cookie and privacy policies.</li>
+</ul>
+<hr>
+<h2 id="6-why-we-collect-your-information">6. Why We Collect Your Information</h2>
+<p>We process the strictly limited information described in this Privacy Policy only for the following legitimate purposes:</p>
 <ol>
 <li><strong>To provide core editing features</strong> you request (importing media, rendering previews, recording voiceovers, exporting MP4 videos, and Auto Cutout segmentation on device);</li>
 <li><strong>To respond to your Feedback and support requests</strong> and communicate with you if you voluntarily provide a reply-to email;</li>
 <li><strong>To prevent duplicate feedback submissions, abuse, and delivery data loss</strong>;</li>
-<li><strong>To maintain stability, reliability, and performance</strong> (local <code>JankStats</code> tuning and Google ML Kit's routine SDK diagnostics); and</li>
+<li><strong>To maintain stability, reliability, and performance</strong> (local <code>JankStats</code> tuning and Google ML Kit&#39;s routine SDK diagnostics); and</li>
 <li><strong>To comply with applicable laws, regulations, and lawful legal obligations.</strong></li>
+</ol>
 <p>We do <strong>not</strong> use your information for targeted advertising, behavioral profiling, credit scoring, or automated decision-making that produces legal or similarly significant effects.</p>
 <hr>
-<h2>7. How We Share, Transfer, and Disclose Information (SDK &amp; Service Directory)</h2>
+<h2 id="7-how-we-share-transfer-and-disclose-information-sdk--service-directory">7. How We Share, Transfer, and Disclose Information (SDK &amp; Service Directory)</h2>
 <p><strong>We do not sell, rent, or trade your personal information.</strong> Except as described in this policy, we share or transmit limited technical/feedback data <strong>only</strong> in these situations:</p>
-<li>With your <strong>explicit action or consent</strong> (for example, submitting Feedback or sharing an exported video via Android's Share Sheet);</li>
+<ol>
+<li>With your <strong>explicit action or consent</strong> (for example, submitting Feedback or sharing an exported video via Android&#39;s Share Sheet);</li>
 <li>With <strong>essential infrastructure/SDK providers</strong> listed below strictly to deliver the stated functionality;</li>
 <li>When <strong>required by applicable law</strong>, mandatory judicial/regulatory orders, or lawful government requests; or</li>
 <li>In connection with protecting the security, rights, and integrity of FlowCut and its users.</li>
+</ol>
 <h3>Directory of Third-Party SDKs &amp; Services Actually Used in FlowCut</h3>
-<div class="table-wrap"><table><thead><tr>
+<table>
+<thead>
+<tr>
 <th>Category</th>
 <th>Service / SDK</th>
 <th>Purpose</th>
 <th>Data Processed / Transmitted</th>
 <th>Privacy Policy / Terms</th>
-</tr></thead><tbody>
-<tr>
+</tr>
+</thead>
+<tbody><tr>
 <td><strong>On-Device ML (Subject Cutout)</strong></td>
 <td><strong>Google ML Kit Selfie Segmentation</strong> (<code>16.0.0-beta6</code>, bundled model) + <strong>Google DataTransport</strong> / Play Services</td>
 <td>Performs local Auto Cutout person segmentation on device; DataTransport sends routine SDK diagnostics</td>
@@ -208,70 +236,74 @@
 <tr>
 <td><strong>Feedback Relay &amp; Email</strong></td>
 <td><strong>Google Apps Script Web App</strong>, <strong>Google <code>MailApp</code></strong>, and optional private <strong>Google Sheet</strong></td>
-<td>Receives voluntary in-app Feedback over HTTPS and emails it to <code>support.ruplebs@gmail.com</code></td>
+<td>Receives voluntary in-app Feedback over HTTPS and emails it to <a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a></td>
 <td>Only fields you submit: category, rating, message, optional reply-to email, random Feedback ID, timestamp, app version, and (if toggled ON) device model/OS/API</td>
 <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td>
 </tr>
 <tr>
 <td><strong>Hosted Legal Pages</strong></td>
 <td><strong>GitHub Pages</strong> (<code>ruppwr.github.io</code>)</td>
-<td>Hosts static online copies of FlowCut's Privacy Policy, Terms &amp; Conditions, and Acknowledgements viewed in-app or in browser</td>
-<td>Standard HTTPS request metadata handled by GitHub Pages when loading the static page</td>
+<td>Hosts static HTML copies of FlowCut&#39;s Privacy Policy, Terms &amp; Conditions, Acknowledgements, and Open Source Licenses opened from <strong>Settings → Legal</strong></td>
+<td>Standard HTTPS request metadata handled by GitHub Pages when you open a legal document</td>
 <td><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></td>
 </tr>
+</tbody></table>
 <p><em>Please note:</em> FlowCut does <strong>not</strong> use AdMob, AppLovin, Unity Ads, Vungle/Liftoff, InMobi, Pangle, Giphy, Firebase Analytics, Crashlytics, ElevenLabs, Google Cloud Speech/TTS, or Microsoft Azure. Any transitive <code>com.google.firebase:*</code> annotation/component libraries present in the APK are <strong>strictly internal dependencies required by Google ML Kit</strong> — Firebase Analytics and Crashlytics are <strong>not</strong> initialized or used.</p>
 <h3>Transfer &amp; Public Disclosure</h3>
-</ol>
 <ul>
 <li><strong>No Unnecessary Transfers:</strong> Apart from the limited Feedback email relay and ML Kit SDK diagnostics above, FlowCut does not transfer your personal information to any company, organization, or individual.</li>
 <li><strong>No Public Disclosure:</strong> FlowCut does <strong>not</strong> publicly disclose your personal information or media unless explicitly instructed by you or strictly required by valid legal process.</li>
-<hr>
-<h2>8. Your Rights &amp; Choices</h2>
-<p>Depending on your jurisdiction, you have the following rights and direct controls over your information:</p>
 </ul>
+<hr>
+<h2 id="8-your-rights--choices">8. Your Rights &amp; Choices</h2>
+<p>Depending on your jurisdiction, you have the following rights and direct controls over your information:</p>
 <ol>
-<li><strong>Right to Access / Know:</strong> You can request information about any feedback emails you sent to <code>support.ruplebs@gmail.com</code> and review everything stored locally inside the App.</li>
+<li><strong>Right to Access / Know:</strong> You can request information about any feedback emails you sent to <a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a> and review everything stored locally inside the App.</li>
 <li><strong>Right to Manage or Revoke Device Permissions:</strong> You may revoke Photos/Videos or Microphone permissions at any time in <strong>Android Settings → Apps → FlowCut → Permissions</strong>.</li>
 <li><strong>Right to Opt Out of Optional Diagnostics in Feedback:</strong> You can turn <strong>OFF</strong> the <strong>&quot;Include Device &amp; App Info&quot;</strong> toggle before submitting Feedback, and you are <strong>never</strong> required to enter an email address.</li>
-<li><strong>Right to Delete Local Data Immediately:</strong></li>
-</ol>
-<ul>
+<li><strong>Right to Delete Local Data Immediately:</strong><ul>
 <li><strong>Clear Cache:</strong> <strong>Settings → Clear Cache</strong> (removes temporary preview/thumbnail caches without affecting saved drafts or gallery exports).</li>
 <li><strong>Delete Feedback History:</strong> Delete individual entries inside <strong>Settings → Feedback</strong>.</li>
 <li><strong>Delete Drafts:</strong> Delete individual or multiple project drafts from the Home screen.</li>
 <li><strong>Delete Everything Locally:</strong> Clear App Data or uninstall FlowCut in Android Settings.</li>
 </ul>
-<ol>
-<li><strong>Right to Request Deletion of Sent Feedback Emails:</strong> Because Feedback emails are received at <code>support.ruplebs@gmail.com</code>, you may email <strong><code>support.ruplebs@gmail.com</code></strong> (including your Feedback ID or the email address/approximate date used) to request deletion of your feedback correspondence and any associated backup row.</li>
+</li>
+<li><strong>Right to Request Deletion of Sent Feedback Emails:</strong> Because Feedback emails are received at <a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a>, you may email <strong><a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a></strong> (including your Feedback ID or the email address/approximate date used) to request deletion of your feedback correspondence and any associated backup row.</li>
 <li><strong>Right to Withdraw Consent / Lodge a Complaint:</strong> You may stop using Feedback or revoke permissions at any time, and you have the right to lodge a complaint with your local data protection authority.</li>
-<hr>
-<h2>9. How We Store, Retain, and Protect Your Information</h2>
 </ol>
+<hr>
+<h2 id="9-how-we-store-retain-and-protect-your-information">9. How We Store, Retain, and Protect Your Information</h2>
 <ul>
-<li><strong>Local Storage &amp; Backup Disabled:</strong> Drafts, preferences, feedback history (up to 20 entries), offline feedback queue (up to 200 items), and caches are stored strictly in FlowCut's private local sandbox on your device. <strong>Android cloud auto-backup is disabled (<code>android:allowBackup=&quot;false&quot;</code>).</strong></li>
-<li><strong>Retention:</strong></li>
+<li><strong>Local Storage &amp; Backup Disabled:</strong> Drafts, preferences, feedback history (up to 20 entries), offline feedback queue (up to 200 items), and caches are stored strictly in FlowCut&#39;s private local sandbox on your device. <strong>Android cloud auto-backup is disabled (<code>android:allowBackup=&quot;false&quot;</code>).</strong></li>
+<li><strong>Retention:</strong><ul>
 <li><strong>Local media, drafts &amp; settings:</strong> Remain on your device until you delete them, clear app data, or uninstall FlowCut.</li>
 <li><strong>Queued feedback (offline):</strong> Retained locally until successfully delivered, permanently failed after retry limits (up to 8 attempts), or cleared when you clear app data/uninstall.</li>
-<li><strong>Delivered feedback emails (and optional backup log):</strong> Retained in our support inbox (<code>support.ruplebs@gmail.com</code>) only as long as reasonably needed to address your issue, improve FlowCut, or comply with legal obligations, and deleted upon verified deletion request.</li>
+<li><strong>Delivered feedback emails (and optional backup log):</strong> Retained in our support inbox (<a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a>) only as long as reasonably needed to address your issue, improve FlowCut, or comply with legal obligations, and deleted upon verified deletion request.</li>
 <li><strong>Server-side duplicate-prevention cache:</strong> Temporary ID cache expires after ~6 hours; recent ID list keeps at most 150 IDs (rolling FIFO replacement).</li>
-<li><strong>Security Safeguards:</strong></li>
+</ul>
+</li>
+<li><strong>Security Safeguards:</strong><ul>
 <li>HTTPS/TLS-only communication for Feedback delivery, strict redirect host allowlisting, bounded payload/response sizes, plain-text email sanitization, and zero hardcoded email passwords or API keys in the APK.</li>
 <li>Android sandbox isolation for all local files.</li>
 <li>While we apply reasonable technical and organizational safeguards appropriate to our App, <strong>no method of electronic transmission or storage is 100% immune to risk</strong>. Please keep independent backups of your important videos, photos, and project files.</li>
+</ul>
+</li>
+</ul>
 <hr>
-<h2>10. Regional Privacy Notices</h2>
+<h2 id="10-regional-privacy-notices">10. Regional Privacy Notices</h2>
 <h3>A. To California Residents (CCPA / CPRA)</h3>
 <p>If you reside in California, under the California Consumer Privacy Act as amended by the California Privacy Rights Act (&quot;CCPA/CPRA&quot;), you have the right to:</p>
-</ul>
 <ol>
 <li><strong>Right to Know</strong> the categories and specific pieces of personal information we collect, use, disclose, or retain;</li>
 <li><strong>Right to Delete</strong> personal information collected from you (subject to lawful exceptions);</li>
 <li><strong>Right to Correct</strong> inaccurate personal information you submitted to us;</li>
 <li><strong>Right to Opt Out of Sale or Sharing:</strong> <strong>FlowCut does NOT sell or &quot;share&quot; (for cross-context behavioral advertising) your personal information</strong>; and</li>
 <li><strong>Right to Non-Discrimination</strong> for exercising any CCPA/CPRA right.</li>
-<p>To exercise these rights, email <strong><code>support.ruplebs@gmail.com</code></strong> with the subject line <code>&quot;California Privacy Request&quot;</code>.</p>
+</ol>
+<p>To exercise these rights, email <strong><a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a></strong> with the subject line <code>&quot;California Privacy Request&quot;</code>.</p>
 <h3>B. To EU / EEA &amp; UK Users (GDPR / UK GDPR)</h3>
-<p>If you reside in the European Union, European Economic Area, or the United Kingdom, you have the following rights regarding any personal data processed by us (primarily Feedback emails/metadata and SDK diagnostics processed by Google under ML Kit's terms):</p>
+<p>If you reside in the European Union, European Economic Area, or the United Kingdom, you have the following rights regarding any personal data processed by us (primarily Feedback emails/metadata and SDK diagnostics processed by Google under ML Kit&#39;s terms):</p>
+<ol>
 <li><strong>Right of Access &amp; Information</strong> (purposes, categories, recipients, retention periods);</li>
 <li><strong>Right to Rectification</strong> of inaccurate personal data;</li>
 <li><strong>Right to Erasure (&quot;Right to be Forgotten&quot;)</strong>;</li>
@@ -282,38 +314,45 @@
 <li><strong>Right Regarding Automated Decision-Making:</strong> <strong>We confirm FlowCut does NOT perform automated decision-making or profiling</strong>;</li>
 <li><strong>Right to Breach Notification</strong> where a personal data breach is likely to result in a high risk to your rights and freedoms; and</li>
 <li><strong>Right to Lodge a Complaint</strong> with your supervisory data protection authority.</li>
-<p><em>Legal Bases (GDPR Art. 6):</em> Performance of requested app features / user-initiated actions (Art. 6(1)(b)/(a)), consent for optional permissions and optional device diagnostics in Feedback (Art. 6(1)(a)), and legitimate interests for duplicate-prevention, security, and app reliability (Art. 6(1)(f)). <em>International Transfers:</em> Feedback sent via Google Apps Script / Gmail and ML Kit diagnostics sent to Google may be processed on Google servers outside your country under Google's standard contractual safeguards.</p>
+</ol>
+<p><em>Legal Bases (GDPR Art. 6):</em> Performance of requested app features / user-initiated actions (Art. 6(1)(b)/(a)), consent for optional permissions and optional device diagnostics in Feedback (Art. 6(1)(a)), and legitimate interests for duplicate-prevention, security, and app reliability (Art. 6(1)(f)). <em>International Transfers:</em> Feedback sent via Google Apps Script / Gmail and ML Kit diagnostics sent to Google may be processed on Google servers outside your country under Google&#39;s standard contractual safeguards.</p>
 <h3>C. To Users in India (DPDP Act, 2023)</h3>
 <p>If you reside in India, under the <strong>Digital Personal Data Protection Act, 2023 (&quot;DPDP Act&quot;)</strong>, you have the right to:</p>
+<ol>
 <li>Obtain a summary of personal data processed by us and the processing activities undertaken;</li>
 <li>Request correction, completion, updating, or erasure of personal data submitted via Feedback;</li>
 <li>Withdraw consent (including revoking device permissions or turning off optional device diagnostics in Feedback); and</li>
-<li>Seek grievance redressal by contacting our support/grievance point at <strong><code>support.ruplebs@gmail.com</code></strong>, and approach the Data Protection Board of India if your grievance remains unresolved.</li>
-<hr>
-<h2>11. Children Under 13 and Minors</h2>
-<p>FlowCut is intended for users aged <strong>13 and older</strong> (or the higher minimum age required by applicable law in your country/region, such as under the GDPR or DPDP Act for verifiable parental consent).</p>
+<li>Seek grievance redressal by contacting our support/grievance point at <strong><a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a></strong>, and approach the Data Protection Board of India if your grievance remains unresolved.</li>
 </ol>
+<hr>
+<h2 id="11-children-under-13-and-minors">11. Children Under 13 and Minors</h2>
+<p>FlowCut is intended for users aged <strong>13 and older</strong> (or the higher minimum age required by applicable law in your country/region, such as under the GDPR or DPDP Act for verifiable parental consent).</p>
 <ul>
 <li>FlowCut does <strong>not</strong> knowingly collect personal information from children under 13 (or the applicable age of consent).</li>
 <li>Core editing happens locally without accounts or FlowCut servers. Routine technical diagnostics from bundled Google ML Kit are described in <strong>Section 3</strong>.</li>
 <li>Parents and legal guardians should supervise minors using the App and ensure minors do not include personal information (such as their email address, full name, or address) in Feedback messages without parental consent.</li>
-<li>If we learn that we have inadvertently received personal information from a child under the applicable age without required parental consent, please contact us at <strong><code>support.ruplebs@gmail.com</code></strong> and we will promptly delete it.</li>
+<li>If we learn that we have inadvertently received personal information from a child under the applicable age without required parental consent, please contact us at <strong><a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a></strong> and we will promptly delete it.</li>
+</ul>
 <hr>
-<h2>12. Contact Us</h2>
+<h2 id="12-contact-us">12. Contact Us</h2>
 <p>If you have any questions, privacy requests, deletion requests, or grievance inquiries regarding this Privacy Policy or FlowCut, please contact us via:</p>
+<ul>
 <li><strong>In-App:</strong> <strong>Settings → Feedback</strong></li>
-<li><strong>Email:</strong> <strong><code>support.ruplebs@gmail.com</code></strong></li>
+<li><strong>Email:</strong> <strong><a href="mailto:support.ruplebs@gmail.com">support.ruplebs@gmail.com</a></strong></li>
 <li><strong>Developer:</strong> FlowCut Team</li>
+</ul>
 <hr>
-<h2>13. Changes to This Privacy Policy</h2>
+<h2 id="13-changes-to-this-privacy-policy">13. Changes to This Privacy Policy</h2>
 <p>We may update this Privacy Policy from time to time to reflect app updates, new features, security enhancements, or legal/regulatory changes. When updates are made:</p>
+<ul>
 <li>The revised Privacy Policy will be published on our hosted page and summarized inside <strong>Settings → Legal → Privacy Policy</strong>;</li>
 <li>The <strong>Effective Date</strong> and <strong>Last Updated</strong> date at the top will be revised;</li>
 <li>For <strong>material changes</strong> (such as adding new types of personal information collection or new cloud/online features), we will notify users clearly within the App or via updated release notices <strong>and</strong> update our Google Play <strong>Data Safety</strong> declarations before release.</li>
+</ul>
 <p><strong>Your continued use of FlowCut after an updated Privacy Policy takes effect means you acknowledge and agree to the updated Privacy Policy.</strong></p>
 <hr>
-<p><em>Your Privacy. Your Media. Your Control.</em></p>
-<p>© 2026 FlowCut Team. All rights reserved.</p>
-
+<p><em>Your Privacy. Your Media. Your Control.</em><br>© 2026 FlowCut Team. All rights reserved.</p>
+</div>
+</div>
 </body>
 </html>
